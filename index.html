@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAF6EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C1322" media="(prefers-color-scheme: dark)">
+<title>온키친 성공 창업</title>
+<meta name="description" content="17가지 창업 전 점검, 업종·평수별 주방 배치도, 하루 필요한 손님 수 계산, 36개월 렌탈 견적까지 한 번에. (주)한소닉과 함께 준비하는 사업 시안">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="온키친 성공 창업">
+<meta property="og:title" content="온키친 성공 창업 — 도면 한 장에서 오픈까지">
+<meta property="og:description" content="17가지 창업 전 점검 · 업종·평수별 주방 도면 · 하루 필요 손님 수 계산 · 36개월 렌탈 견적">
+<meta property="og:url" content="https://jung-deb.github.io/onkitchen-startup/">
+<meta property="og:image" content="https://jung-deb.github.io/onkitchen-startup/og-startup.png?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="온키친 성공 창업 — 도면 한 장에서 오픈까지">
+<meta name="twitter:description" content="17가지 창업 전 점검 · 업종·평수별 주방 도면 · 하루 필요 손님 수 계산 · 36개월 렌탈 견적">
+<meta name="twitter:image" content="https://jung-deb.github.io/onkitchen-startup/og-startup.png?v=1">
+<style id="css">
+/* ── 온키친 성공 창업 · On Kitchen Center precision design ──
+   Warm Ivory #FAF6EE · White cards · Deep Navy #14213D · Signature Orange #E86A17 · Slate #5A6577
+   외부 폰트/CDN 없음(Pretendard 내장 + 시스템 폰트 폴백) · 라이트/다크 토큰 · 44px 터치 타깃 */
+:root{
+  color-scheme: light dark;
+  --bg:#FAF6EE; --bg-2:#F3EDE1; --sand:#EFE7D8; --surface:#FFFFFF; --surface-2:#FBF8F2;
+  --ink:#14213D; --ink-2:#33415C; --mute:#5A6577;
+  --line:rgba(20,33,61,.09); --line-2:rgba(20,33,61,.20);
+  --navy:#14213D; --bp:#1B2A4A;
+  --hero-a:#14213D; --hero-b:#1C2E54;
+  --accent:#E86A17; --accent-text:#B4490C; --price:#C2470B;
+  --btn-bg:#C2530F; --btn-fg:#FFFFFF;
+  --yes-bg:#0B6B4B; --yes-fg:#FFFFFF;
+  --no-bg:#B4460B; --no-fg:#FFFFFF;
+  --unk-bg:#4B5A72; --unk-fg:#FFFFFF;
+  --ok:#0C6F4E;
+  --field:#FFFFFF;
+  --foot-bg:#0F1A30; --foot-fg:#A9B6CC; --foot-ink:#EAF0F9;
+  --shadow:0 1px 2px rgba(20,33,61,.05),0 16px 36px -24px rgba(20,33,61,.40);
+  --shadow-sm:0 1px 2px rgba(20,33,61,.07),0 4px 12px -6px rgba(20,33,61,.20);
+  --r:18px; --r-sm:13px;
+  --hdr:66px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0C1322; --bg-2:#101A2E; --sand:#18243D; --surface:#141E36; --surface-2:#101A2E;
+    --ink:#F1F4FA; --ink-2:#CBD3E3; --mute:#A3AFC5;
+    --line:rgba(255,255,255,.10); --line-2:rgba(255,255,255,.24);
+    --bp:#172645;
+    --hero-a:#0E1830; --hero-b:#162746;
+    --accent:#FF8A3D; --accent-text:#FFB27D; --price:#FFA45C;
+    --btn-bg:#FF9248; --btn-fg:#14213D;
+    --yes-bg:rgba(52,190,140,.22); --yes-fg:#7CE3BE;
+    --no-bg:rgba(255,138,61,.24); --no-fg:#FFC196;
+    --unk-bg:rgba(148,163,184,.24); --unk-fg:#D9E1EF;
+    --ok:#5FD3A8;
+    --field:#0F1729;
+    --foot-bg:#070D1A; --foot-fg:#93A1BA; --foot-ink:#EAF0F9;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 40px -22px rgba(0,0,0,.8);
+    --shadow-sm:0 1px 2px rgba(0,0,0,.4),0 6px 14px -8px rgba(0,0,0,.6);
+  }
+}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--hdr) + 14px)}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font:400 16px/1.62 "Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans CJK KR",sans-serif;
+  word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  -webkit-tap-highlight-color:transparent;
+}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.02em;line-height:1.2}
+h2{font-size:clamp(21px,2.1vw,26px)}
+h3{font-size:17px;font-weight:700;letter-spacing:-.01em}
+p{margin:0 0 12px;max-width:70ch}
+p:last-child{margin-bottom:0}
+a{color:var(--ink)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.small{font-size:13.5px;line-height:1.6;color:var(--mute)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
+::selection{background:rgba(232,106,23,.25)}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding-inline:clamp(14px,3vw,28px)}
+
+/* ── Header ── */
+header#top{
+  position:sticky;top:0;z-index:60;border-bottom:1px solid var(--line);
+  background:var(--bg);
+  background:color-mix(in srgb,var(--bg) 84%,transparent);
+  -webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);
+}
+.hbar{display:flex;align-items:center;gap:14px;min-height:var(--hdr);padding-block:8px}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit;flex:none}
+.onmark{width:38px;height:38px;border-radius:12px;background:linear-gradient(160deg,#1D2F55,#14213D);display:grid;place-items:center;box-shadow:0 8px 16px -10px rgba(20,33,61,.7);flex:none}
+.bt{display:flex;flex-direction:column;align-items:flex-start;line-height:1.15;gap:2px}
+.bt b{font-size:16.5px;letter-spacing:-.025em;font-weight:800;white-space:nowrap}
+.bt em{font-style:normal;font-size:11px;color:var(--ink-2);font-weight:600;letter-spacing:.02em;background:var(--sand);border:1px solid var(--line);border-radius:99px;padding:1px 8px;line-height:1.45}
+nav#nav{
+  display:flex;gap:3px;margin-left:auto;padding:4px;border-radius:999px;
+  background:var(--sand);border:1px solid var(--line);
+  max-width:100%;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
+}
+nav#nav::-webkit-scrollbar{display:none}
+nav#nav a{
+  display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;
+  min-height:44px;padding:0 14px;border-radius:999px;text-decoration:none;
+  color:var(--ink-2);font-size:14px;font-weight:600;white-space:nowrap;letter-spacing:-.01em;
+  transition:background .18s,color .18s,box-shadow .18s;
+}
+nav#nav a:hover{color:var(--ink)}
+nav#nav a[aria-current]{background:var(--surface);color:var(--ink);font-weight:800;box-shadow:var(--shadow-sm)}
+@media(max-width:780px){
+  :root{--hdr:112px}
+  .hbar{flex-wrap:wrap;gap:8px;padding-block:8px 10px}
+  nav#nav{flex:1 0 100%;margin-left:0;width:100%;gap:2px}
+  nav#nav a{flex:1 1 auto;padding:0 8px;font-size:13px}
+}
+
+/* ── Buttons & form controls ── */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  min-height:48px;padding:0 22px;border:0;border-radius:13px;
+  background:var(--btn-bg);color:var(--btn-fg);font-weight:700;font-size:15.5px;line-height:1.2;
+  text-decoration:none;cursor:pointer;text-align:center;
+  box-shadow:0 10px 20px -12px rgba(194,83,15,.75);
+  transition:transform .12s ease,filter .15s ease,box-shadow .15s ease;
+}
+.btn:hover{filter:brightness(1.07)}
+.btn:active{transform:translateY(1px) scale(.99)}
+.btn.block{display:flex;width:100%}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line-2);box-shadow:none}
+.btn.ghost:hover{background:var(--sand);filter:none}
+.hero .btn.ghost,.band.ink .btn.ghost{color:#F1F5FB;border-color:rgba(255,255,255,.32)}
+.hero .btn.ghost:hover,.band.ink .btn.ghost:hover{background:rgba(255,255,255,.09);filter:none}
+input,select,textarea{
+  width:100%;min-height:48px;padding:10px 12px;border:1px solid var(--line-2);border-radius:12px;
+  background:var(--field);color:var(--ink);font-size:16px;
+  transition:border-color .15s,box-shadow .15s;
+}
+input::placeholder,textarea::placeholder{color:var(--mute);opacity:.8}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(232,106,23,.18)}
+textarea{line-height:1.68;resize:vertical}
+select{min-height:48px}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+legend{padding:0;margin-bottom:8px;font-size:13px;font-weight:700;color:var(--mute);letter-spacing:.01em}
+.fl{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--mute);align-content:start}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fgrid .wide{grid-column:1/-1}
+@media(max-width:600px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+
+/* ── Hero ── */
+.hero{
+  position:relative;overflow:hidden;color:#F4F7FC;
+  padding:clamp(28px,4.2vw,58px) 0 clamp(58px,6.4vw,88px);
+  background:
+    radial-gradient(760px 380px at 90% -12%,rgba(232,106,23,.24),transparent 62%),
+    linear-gradient(155deg,var(--hero-a),var(--hero-b));
+}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);
+  background-size:30px 30px;
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.4) 72%,transparent);
+  mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.4) 72%,transparent);
+}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,1fr);gap:clamp(20px,3vw,46px);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.03em;color:#FFC08A}
+.eyebrow::before{content:"";width:22px;height:2px;border-radius:2px;background:#FF9248}
+h1.hero-h{font-size:clamp(31px,4.5vw,56px);line-height:1.15;font-weight:800;letter-spacing:-.035em;color:#fff}
+.lead{margin:18px 0 0;font-size:clamp(16px,1.45vw,19px);font-weight:600;color:#E7EDF8;max-width:34ch;line-height:1.5}
+.lead b{font-weight:700;color:#fff}
+.why{margin:8px 0 0;font-size:14.5px;line-height:1.72;color:#BAC6DB;max-width:50ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hero-sub{margin:18px 0 0;font-size:13.5px;color:#9FB0CC;font-weight:600}
+.draft{margin:0;padding:14px;border-radius:20px;background:rgba(8,15,30,.44);border:1px solid rgba(255,255,255,.15);box-shadow:0 34px 64px -34px rgba(0,0,0,.7)}
+.draft svg{display:block;width:100%;height:auto;max-height:44vh}
+@media(max-width:900px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr)}
+  #plan0{display:none}
+}
+
+/* ── Cards, bands ── */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.pad{padding:clamp(18px,2.4vw,28px)}
+.card h2{font-size:clamp(19px,1.8vw,23px);margin-bottom:12px}
+.card h2:not(:first-child){margin-top:24px}
+.band{padding-block:clamp(24px,3.2vw,44px)}
+.band.tight{padding-top:clamp(14px,2vw,24px);padding-bottom:clamp(8px,1vw,14px)}
+.band.sand{background:var(--bg-2)}
+.band.ink{
+  color:#EEF3FA;color-scheme:dark;
+  background:
+    radial-gradient(680px 300px at 100% 0%,rgba(232,106,23,.16),transparent 66%),
+    linear-gradient(160deg,#14213D,#1B2C53);
+}
+.band.ink h2,.band.ink h3{color:#fff}
+.band.ink p{color:#C3CFE2}
+.band.ink .small{color:#A3B1C9}
+.band.ink a{color:#FFC08A}
+.band.ink .fl{color:#BCCAE0}
+.band.ink input,.band.ink select,.band.ink textarea{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.24);color:#F4F7FC}
+.band.ink input::placeholder,.band.ink textarea::placeholder{color:rgba(255,255,255,.45)}
+.band.ink input:focus,.band.ink textarea:focus,.band.ink select:focus{border-color:#FF9A52;box-shadow:0 0 0 4px rgba(255,154,82,.22)}
+.band.ink .plain li{color:#C9D4E6}
+.note{margin-top:14px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
+.row{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.row h2{margin:0}
+
+/* ── Start · checklist ── */
+.pull{margin-top:clamp(-64px,-5vw,-34px);position:relative;z-index:2}
+.checkpanel{padding:clamp(18px,2.4vw,30px);display:grid;gap:10px}
+.ckhead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ckhead h2{margin:0;font-size:clamp(22px,2.4vw,28px)}
+.chip{display:inline-flex;align-items:center;min-height:30px;padding:0 12px;border-radius:99px;background:var(--sand);border:1px solid var(--line);font-size:13px;font-weight:800;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.ck-sum{margin:0;font-size:14px;color:var(--ink-2);line-height:1.6}
+.meter{height:8px;border-radius:99px;background:var(--sand);overflow:hidden;margin:2px 0 4px}
+.meter i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#E86A17,#F5A04C);transition:width .4s cubic-bezier(.2,.8,.2,1)}
+.grp h3{font-size:15.5px;font-weight:800;letter-spacing:-.01em;color:var(--ink);margin:0 0 2px;padding:0 0 6px}
+.chk{display:grid;grid-template-columns:minmax(0,1fr) 224px;gap:6px 16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.chk:last-child{border-bottom:0;padding-bottom:2px}
+.cq{display:grid;gap:2px}
+.cq b{font-size:15px;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+.cq span{font-size:13.5px;color:var(--mute);line-height:1.5}
+.tip{grid-column:1/-1;margin:4px 0 0;padding:10px 13px;border-radius:11px;background:var(--sand);font-size:13.5px;line-height:1.62;color:var(--ink-2)}
+.tip a{color:var(--accent-text);font-weight:700;text-underline-offset:3px}
+@media(max-width:660px){
+  .chk{grid-template-columns:minmax(0,1fr);gap:8px}
+  .chk .seg.ans{width:100%}
+}
+.seg{display:flex;gap:4px;padding:4px;background:var(--sand);border:1px solid var(--line);border-radius:14px}
+.seg button{
+  flex:1 1 0;min-height:44px;border:0;border-radius:10px;background:transparent;
+  font-size:14.5px;font-weight:600;color:var(--ink-2);padding:0 8px;white-space:nowrap;
+  transition:background .16s,color .16s,box-shadow .16s;
+}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:800;box-shadow:var(--shadow-sm)}
+.seg.ans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));flex:none}
+.seg.ans button{font-size:14px;padding:0 4px}
+.seg.ans button[aria-pressed=true][data-v=y]{background:var(--yes-bg);color:var(--yes-fg)}
+.seg.ans button[aria-pressed=true][data-v=n]{background:var(--no-bg);color:var(--no-fg)}
+.seg.ans button[aria-pressed=true][data-v=u]{background:var(--unk-bg);color:var(--unk-fg)}
+.checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px;align-items:start}
+.checks .grp{padding:clamp(16px,2vw,22px)}
+
+/* ── Lists ── */
+.plain{margin:0 0 14px;padding:0;list-style:none;display:grid;gap:8px}
+.plain:last-child{margin-bottom:0}
+.plain li{position:relative;padding-left:18px;font-size:14.5px;line-height:1.62;color:var(--ink-2)}
+.plain li::before{content:"";position:absolute;left:2px;top:.66em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.plain li b{color:var(--ink);font-weight:700}
+
+/* ── Guest calculator ── */
+.verdict{margin-top:18px;padding:16px 18px 14px;border-radius:14px;background:var(--bg-2);border:1px solid var(--line);display:grid;gap:2px}
+.verdict .vl{font-size:13px;font-weight:700;color:var(--mute);letter-spacing:.01em}
+.verdict strong{font-size:clamp(34px,3.8vw,44px);font-weight:800;letter-spacing:-.035em;line-height:1.15;color:var(--price);font-variant-numeric:tabular-nums}
+#needN{font-size:13.5px;color:var(--ink-2);line-height:1.6;margin-top:4px}
+
+/* ── Ink band path & link cards ── */
+.path{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:pt}
+.path li{counter-increment:pt;padding:16px;border-radius:15px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);font-size:14px;color:#C3CFE2;line-height:1.58}
+.path li::before{content:counter(pt,decimal-leading-zero);display:block;font-size:12px;font-weight:800;letter-spacing:.1em;color:#FF9A52;margin-bottom:6px;font-variant-numeric:tabular-nums}
+.path h3{font-size:16.5px;margin-bottom:4px}
+@media(max-width:780px){.path{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:400px){.path{grid-template-columns:minmax(0,1fr)}}
+.inkcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.icard{padding:18px 18px 16px;border-radius:16px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.icard p{flex:1;font-size:14.5px}
+@media(max-width:700px){.inkcards{grid-template-columns:minmax(0,1fr)}}
+
+/* ── Blueprint board (deep navy drafting floor) ── */
+.board{
+  position:relative;color:#EEF3FA;border-radius:20px;padding:clamp(16px,2vw,24px);
+  border:1px solid rgba(255,255,255,.09);box-shadow:var(--shadow);overflow:hidden;
+  background:
+    linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px) 0 0/28px 28px,
+    linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px) 0 0/28px 28px,
+    linear-gradient(180deg,#1E2F55 0%,#1B2A4A 55%,#16233F 100%);
+  background-color:#1B2A4A;
+}
+.board-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.board h1{font-size:clamp(21px,2.4vw,30px);line-height:1.2;color:#fff;letter-spacing:-.03em;font-weight:800}
+.board-tag{font-size:11.5px;font-weight:700;letter-spacing:.04em;color:#FFC08A;border:1px solid rgba(255,192,138,.36);background:rgba(232,106,23,.13);padding:3px 10px;border-radius:99px;white-space:nowrap;flex:none}
+.board-lead{margin:6px 0 14px;font-size:15px;line-height:1.7;color:#C7D3E6;max-width:54ch}
+.board-note{margin:8px 0 0;font-size:13px;line-height:1.6;color:#B9C6DC}
+.board-note b{color:#FFC46B}
+.board-note a{color:#FFC08A;text-underline-offset:3px}
+.board svg{display:block;width:100%;height:auto;max-height:56vh}
+.zones{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:10px}
+.zc{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#DCE5F4;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:99px;padding:4px 10px;line-height:1.35;white-space:nowrap}
+.zc i{width:8px;height:8px;border-radius:50%;flex:none}
+.z-cold i{background:#6BB8F0}.z-fire i{background:#F2A03D}.z-wet i{background:#4CC9B0}.z-mid i{background:#C3CEDF}.z-top i{background:#C7B8F2}
+
+/* ── Build view grid ── */
+.build-grid{
+  display:grid;grid-template-columns:minmax(0,1.62fr) minmax(320px,1fr);
+  grid-template-areas:"board cond" "board fee";gap:16px;align-items:start;
+}
+.build-grid>.board{grid-area:board;position:sticky;top:calc(var(--hdr) + 14px)}
+.build-cond{grid-area:cond;padding:clamp(16px,2vw,22px);display:grid;gap:14px}
+.build-fee{grid-area:fee;padding:clamp(16px,2vw,22px);display:grid;gap:14px}
+@media(max-width:900px){
+  .build-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"cond" "board" "fee"}
+  .build-grid>.board{position:static}
+}
+.own{display:grid;gap:4px;margin:0;padding:13px 14px;border-radius:14px;background:linear-gradient(135deg,rgba(232,106,23,.11),rgba(232,106,23,.03));border:1px solid rgba(232,106,23,.30)}
+.own b{font-size:15px;font-weight:800;color:var(--accent-text);letter-spacing:-.01em}
+.own span{font-size:13.5px;line-height:1.56;color:var(--ink-2)}
+.price{display:grid;gap:2px}
+.price .plabel{font-size:13px;font-weight:700;color:var(--mute);letter-spacing:.01em}
+.price strong{font-size:clamp(38px,4.2vw,50px);font-weight:800;letter-spacing:-.04em;line-height:1.1;color:var(--price);font-variant-numeric:tabular-nums}
+.price .psub{font-size:13px;color:var(--mute);line-height:1.56}
+#sum{display:grid;grid-template-columns:1fr auto;gap:8px 12px;margin:2px 0 0;padding-top:12px;border-top:1px dashed var(--line-2)}
+#sum dt{font-size:14px;color:var(--ink-2)}
+#sum dd{margin:0;text-align:right;font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink)}
+#sum .total{padding-top:10px;border-top:1px solid var(--line);font-size:15.5px;color:var(--ink)}
+#sum dt.total b{font-weight:800}
+#sum dd.total{font-weight:800;color:var(--price)}
+#feeNote, [data-t=feeNote]{margin:0}
+
+/* ── Items & steppers ── */
+#items{display:grid;gap:8px;margin-bottom:14px}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto 122px;gap:10px 12px;align-items:center;padding:11px 14px;border:1px solid var(--line);border-radius:14px;background:var(--surface-2)}
+.iname{display:grid;gap:2px}
+.iname b{font-size:15px;font-weight:700;letter-spacing:-.01em}
+.iname small{font-size:12.5px;color:var(--mute);line-height:1.45}
+.step{display:flex;align-items:center;gap:4px}
+.step button{width:44px;height:44px;border-radius:12px;border:1px solid var(--line-2);background:var(--surface);font-size:19px;line-height:1;font-weight:600;color:var(--ink);display:grid;place-items:center;transition:background .15s,transform .1s}
+.step button:hover{background:var(--sand)}
+.step button:active{transform:scale(.94)}
+.step span{width:30px;text-align:center;font-weight:800;font-variant-numeric:tabular-nums}
+.item output{text-align:right;font-weight:700;font-size:14px;font-variant-numeric:tabular-nums;color:var(--ink);white-space:nowrap}
+@media(max-width:560px){
+  .item{grid-template-columns:minmax(0,1fr) auto}
+  .item output{grid-column:1;grid-row:2;text-align:left;font-weight:600;color:var(--ink-2)}
+}
+
+/* ── Washer picks & chips ── */
+.picks{display:grid;gap:8px;margin-bottom:4px}
+.pick{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;background:var(--surface);border:1px solid var(--line-2);border-radius:14px;padding:10px 12px;min-height:62px;transition:border-color .15s,box-shadow .15s}
+.pick:hover{border-color:var(--ink-2)}
+.pick[aria-pressed=true]{border-color:var(--accent);box-shadow:0 0 0 3px rgba(232,106,23,.17)}
+.rl{display:flex;align-items:center;gap:10px;min-width:0}
+.rad{width:20px;height:20px;border-radius:50%;border:2px solid var(--line-2);flex:none;display:grid;place-items:center}
+.pick[aria-pressed=true] .rad{border-color:var(--accent)}
+.pick[aria-pressed=true] .rad::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.rt{display:grid;gap:2px}
+.pn{display:flex;align-items:baseline;gap:6px}
+.pn b{font-size:15px;font-weight:700;letter-spacing:-.01em}
+.pn em{font-style:normal;font-size:12px;font-weight:600;color:var(--mute);letter-spacing:.01em}
+.rt small{font-size:12.5px;color:var(--mute);line-height:1.45}
+.pick .pp{font-size:13.5px;font-weight:700;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 15px;border-radius:99px;border:1px solid var(--line-2);background:var(--surface);font-size:14px;font-weight:600;color:var(--ink-2);transition:background .15s,color .15s,border-color .15s}
+.chips button:hover{border-color:var(--ink-2)}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700}
+
+/* ── Comparison bars ── */
+.cmpcard{display:grid;gap:18px}
+#cmp{display:grid;gap:16px}
+.bar .bt{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:7px}
+.bar .bt span{font-size:14.5px;font-weight:600;color:var(--ink-2)}
+.bar .bt b{font-size:16.5px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--ink);white-space:nowrap}
+.bar .tr{height:20px;border-radius:99px;background:var(--sand);overflow:hidden}
+.bar .tr i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--ink-2),var(--ink));transition:width .45s cubic-bezier(.2,.8,.2,1)}
+.bar.hot .tr i{background:linear-gradient(90deg,#E86A17,#FF9F55)}
+.bar.hot .bt b{color:var(--price)}
+
+/* ── Steps ── */
+.steps{list-style:none;margin:0;padding:0;display:grid;counter-reset:st}
+.steps li{counter-increment:st;position:relative;padding:10px 0 10px 40px;border-bottom:1px solid var(--line)}
+.steps li:last-child{border-bottom:0;padding-bottom:2px}
+.steps li::before{content:counter(st);position:absolute;left:0;top:11px;width:27px;height:27px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;background:var(--sand);color:var(--ink-2);border:1px solid var(--line);font-variant-numeric:tabular-nums}
+.steps li.ok::before{content:"✓";background:var(--yes-bg);color:var(--yes-fg);border-color:transparent;font-size:13.5px}
+.steps a{display:grid;gap:2px;color:inherit;text-decoration:none}
+.steps b{font-size:15.5px;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+.steps span{font-size:13.5px;color:var(--mute);line-height:1.55}
+.steps .ok b::after{content:" 완료";color:var(--ok);font-size:12.5px;font-weight:700;margin-left:4px}
+
+/* ── Brand view ── */
+.duo{display:grid;grid-template-columns:minmax(0,1.28fr) minmax(300px,1fr);gap:16px;align-items:start}
+@media(max-width:900px){.duo{grid-template-columns:minmax(0,1fr)}}
+#hqForm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:600px){#hqForm{grid-template-columns:minmax(0,1fr)}}
+#hqOut{margin-top:4px;padding-top:16px;border-top:1px solid var(--line)}
+#hqOut h3{margin-bottom:8px;font-size:17px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:22px}
+.kpi div{padding:16px;border-radius:14px;background:var(--bg-2);border:1px solid var(--line);font-size:13.5px;color:var(--ink-2);line-height:1.5}
+.kpi b{display:block;font-size:clamp(25px,2.5vw,31px);font-weight:800;letter-spacing:-.035em;color:var(--price);line-height:1.2;margin-bottom:4px;font-variant-numeric:tabular-nums;overflow-wrap:normal}
+#brOut h3{margin-bottom:6px}
+.glist{color:var(--ink-2)}
+
+/* ── Apply / Kakao consult ── */
+#msg{min-height:220px;font-size:14.5px;line-height:1.78}
+#msg2{min-height:190px;font-size:14.5px;line-height:1.78}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.acts .small{flex-basis:100%;margin:0;color:#C3CFE2}
+.acts .small:empty{display:none}
+
+/* ── Footer & toast ── */
+footer{background:var(--foot-bg);color:var(--foot-fg);padding:26px 0 calc(26px + env(safe-area-inset-bottom));font-size:13.5px;line-height:1.72}
+footer .wrap{display:grid;gap:6px}
+footer p{margin:0;max-width:none}
+footer b{color:var(--foot-ink)}
+footer a{color:var(--foot-ink);text-decoration:underline;text-underline-offset:3px}
+.toast{
+  position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));z-index:100;
+  transform:translate(-50%,16px);opacity:0;pointer-events:none;
+  max-width:calc(100vw - 32px);padding:12px 18px;border-radius:14px;
+  background:var(--ink);color:var(--bg);font-size:14px;font-weight:700;text-align:center;
+  box-shadow:0 18px 40px -12px rgba(0,0,0,.55);
+  transition:opacity .22s ease,transform .22s ease;
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* ── Anchors under sticky header: html scroll-padding-top 이 헤더 높이를 비켜 준다 ── */
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{transition-duration:.001ms!important;animation-duration:.001ms!important}
+}
+</style>
+</head>
+<body>
+<header id="top">
+  <div class="wrap hbar">
+    <a class="brand" href="#start" aria-label="온키친 성공 창업 처음으로">
+      <span class="onmark" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none"><path d="M12 3.1v8.3" stroke="#FF8A3D" stroke-width="2.8" stroke-linecap="round"/><path d="M17.1 6.7a8 8 0 1 1-10.2 0" stroke="#FF8A3D" stroke-width="2.8" stroke-linecap="round"/></svg></span>
+      <span class="bt"><b>온키친 성공 창업</b><em>(주)한소닉</em></span>
+    </a>
+    <nav id="nav" aria-label="화면"></nav>
+  </div>
+</header>
+<main>
+<section id="v-start" class="view">
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">외식업 창업 안내</p>
+        <h1 class="hero-h"><span data-t="t1"></span><br><span data-t="t2"></span></h1>
+        <p class="lead"><b data-t="who"></b></p>
+        <p class="why"><span data-t="why"></span></p>
+        <div class="hero-cta"><a class="btn" href="#build">주방 맞추기</a><a class="btn ghost" href="#guest">손님 수 계산하기</a></div>
+        <p class="hero-sub" data-t="sub"></p>
+      </div>
+      <figure class="draft" id="plan0" aria-label="표준 주방 배치 예시"></figure>
+    </div>
+  </div>
+  <div class="wrap pull">
+    <div class="card checkpanel" id="site">
+      <div class="ckhead"><h2>창업 전 점검</h2><span class="chip" id="ckCount" aria-hidden="true"></span></div>
+      <p id="ckSum" class="ck-sum" aria-live="polite"></p>
+      <div class="meter" role="progressbar" aria-label="창업 전 점검 진행률" aria-valuemin="0" aria-valuemax="17"><i id="ckBar"></i></div>
+      <div id="ck0"></div>
+      <a class="btn block" href="#more">나머지 점검 이어 하기</a>
+    </div>
+  </div>
+  <div class="band sand" id="more">
+    <div class="wrap">
+      <div class="checks" id="ckRest"></div>
+      <p class="small note">신고와 서류는 <a href="https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&amp;csmSeq=839&amp;ccfNo=5&amp;cciNo=1&amp;cnpClsNo=1" target="_blank" rel="noopener">찾기쉬운 생활법령정보</a> 2026년 10월 15일 기준입니다. 지역과 가게에 따라 다르니 신고 전에 구청에 확인하세요.</p>
+    </div>
+  </div>
+  <div class="band">
+    <div class="wrap cols">
+      <div class="card pad"><h2>먼저 도와드릴 것</h2><div id="ckHelp"></div></div>
+      <div class="card pad" id="guest">
+        <h2>하루에 손님 몇 명이면 되나요?</h2>
+        <p>처음 숫자는 예시입니다. 내 가게 숫자로 바꿔 보세요.</p>
+        <div class="grid" id="biz"></div>
+        <div class="verdict" aria-live="polite"><span class="vl">손해 보지 않는 손님 수</span><strong id="need"></strong><span id="needN"></span></div>
+        <p class="small" style="margin-top:12px">세금, 대출 원금, 사장님 생활비는 넣지 않았습니다. 생활비는 다른 고정비에 더해 보세요.</p>
+      </div>
+    </div>
+  </div>
+  <div class="band ink">
+    <div class="wrap">
+      <h2>도면 한 장에서 오픈까지</h2>
+      <p>가게 도면 한 장으로 시작합니다. 1999년부터 주방을 설계해 온 온키친랩의 경험으로 배치와 동선을 먼저 잡습니다.</p>
+      <ol class="path"><li><h3>설계</h3>도면을 보고 배치와 동선을 잡습니다</li><li><h3>기기와 물품</h3>꼭 필요한 것만 골라 견적을 냅니다</li><li><h3>설치와 오픈</h3>현장을 확인하고 시운전까지 합니다</li><li><h3>매달 돌봄</h3>코디가 찾아가 3년 동안 살핍니다</li></ol>
+      <div class="inkcards">
+        <div class="icard"><h3>주방자료집</h3><p>108평 구내식당과 41평 대형 주방의 설계안을 3D 조감도와 도면으로 볼 수 있습니다.</p><a class="btn ghost" data-l="book" target="_blank" rel="noopener">설계안 보기</a></div>
+        <div class="icard"><h3>온키친몰</h3><p>주방설비와 주방용품을 둘러볼 수 있습니다. 결제는 아직 준비 중이라, 마음에 드는 제품은 견적으로 알려 드립니다.</p><a class="btn ghost" data-l="mall" target="_blank" rel="noopener">제품 둘러보기</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="v-build" class="view" hidden>
+  <div class="band tight">
+    <div class="wrap build-grid">
+      <div class="card build-cond">
+        <fieldset><legend>업종</legend><div class="seg" id="s-type"></div></fieldset>
+        <fieldset><legend>주방 크기</legend><div class="seg" id="s-size"></div></fieldset>
+        <p class="own"><b>3년 렌탈, 그다음은 내 주방</b><span data-t="own"></span></p>
+      </div>
+      <div class="board" id="planBoard">
+        <div class="board-head"><h1 id="planT"></h1><span class="board-tag">배치 예시</span></div>
+        <div id="plan"></div>
+        <p id="planN" class="board-note"></p>
+        <p class="board-note">더 큰 주방이 궁금하시면 <a data-l="book" target="_blank" rel="noopener">주방자료집의 설계안</a>을 보세요.</p>
+      </div>
+      <div class="card build-fee">
+        <div id="feeBox">
+          <div class="price" aria-live="polite"><span class="plabel">예상 월 렌탈료</span><strong id="fee"></strong><span id="feeN" class="psub"></span></div>
+          <dl id="sum"></dl>
+        </div>
+        <a class="btn block" href="#apply">이 주방으로 상담하기</a>
+        <p class="small" data-t="feeNote"></p>
+      </div>
+    </div>
+  </div>
+  <div class="band">
+    <div class="wrap cols">
+      <div class="card pad">
+        <h2>들어가는 기기</h2>
+        <div id="items"></div>
+        <button id="reset" class="btn ghost">표준 구성으로 되돌리기</button>
+      </div>
+      <div class="card pad">
+        <h2>식기세척기</h2>
+        <div id="washers" class="picks"></div>
+        <h2>고장과 관리</h2>
+        <ul class="plain"><li><b>렌탈 3년 동안</b> 무료 비포서비스와 고장 수리가 렌탈료에 들어 있습니다. 소모품과 고객 과실은 따로입니다.</li><li><b>3년 뒤부터</b> 내 주방이 된 기기를 유상 케어 서비스로 돌봐 드립니다. 원하실 때 가입하고, 요금은 정해지면 알려 드립니다.</li></ul>
+        <h2>더 필요한 것</h2>
+        <p class="small">고르시면 상담 때 따로 견적합니다.</p>
+        <div id="extras" class="chips"></div>
+      </div>
+    </div>
+  </div>
+  <div class="band sand" id="cmpBox">
+    <div class="wrap">
+      <h2>사는 것과 빌리는 것, 총액으로 비교하세요</h2>
+      <div class="card pad cmpcard"><div id="cmp"></div></div>
+      <p id="cmpN" class="small note"></p>
+    </div>
+  </div>
+  <div class="band">
+    <div class="wrap cols">
+      <div class="card pad"><h2>요금에 들어 있지 않은 것</h2><ul class="plain"><li>후드, 덕트, 송풍기</li><li>가스 배관과 연결</li><li>전기 증설과 전용 콘센트</li><li>급수, 배수 배관과 그리스트랩</li><li>바닥, 벽 공사와 자동소화장치</li></ul><p class="small">공사는 폐업해도 회수할 수 없어 따로 견적합니다. 벽선반도 벽에 고정하므로 처음에 구매합니다.</p></div>
+      <div class="card pad"><h2>3년 뒤 주방은 고객님 것입니다</h2><p data-t="own"></p><p>3년이 되기 전에 가게가 문을 닫으면 저희가 기기를 회수하고 손봐서 다음 창업자에게 다시 렌탈합니다. 장사가 잘되어도 렌탈료를 더 받지 않습니다.</p></div>
+    </div>
+  </div>
+  <div class="band ink" id="apply">
+    <div class="wrap">
+      <h2>카카오톡으로 상담하기</h2>
+      <p>고르신 주방과 점검 결과를 아래 글로 정리했습니다. 복사해서 카카오톡 상담창에 붙여 넣어 주세요. 이 화면은 이름과 연락처를 받거나 저장하지 않습니다.</p>
+      <form id="ask" class="fgrid">
+        <label class="fl">가게 위치<input id="f-area" placeholder="예: 김포 구래동"></label>
+        <label class="fl">개업 예정<input id="f-open" type="month"></label>
+        <label class="fl wide">남길 말<input id="f-memo"></label>
+        <label class="fl wide">보낼 글<textarea id="msg" rows="9" readonly></textarea></label>
+      </form>
+      <div class="acts"></div>
+    </div>
+  </div>
+</section>
+<section id="v-brand" hidden></section>
+<section id="v-care" hidden></section>
+</main>
+<footer>
+  <div class="wrap">
+    <p><b>온키친 성공 창업</b>, <a href="https://www.hansonic.com" target="_blank" rel="noopener">(주)한소닉</a><span id="tel"></span></p>
+    <p><span data-t="foot"></span> <span id="footFee">기기 값은 2026년 12월 30일 인터넷 최저가 기준입니다.</span></p>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script id="copy" type="application/json">{
+  "t1": "당신의 뜻을 펼칠 가게,",
+  "t2": "성공까지 함께합니다",
+  "who": "우리는 렌트 회사가 아니라 가게를 돌보는 회사입니다.",
+  "why": "외식업 창업자의 성공을 돕습니다. 젊은 창업자가 자기 뜻을 펼치고, 그 성공이 더 건강한 사회를 만드는 것이 우리가 이 일을 하는 이유입니다.",
+  "sub": "처음 여는 분도, 다시 시작하는 분도 함께합니다.",
+  "showFee": true,
+  "feeNote": "부가세 포함 예상 금액이며 아직 확정 전입니다. 현장 확인과 심사 뒤에 정합니다.",
+  "own": "36개월을 채우면 추가 비용 없이 기기 소유권이 고객님께 넘어갑니다.",
+  "cody": "코디는 매달 사장님의 이야기를 듣고, 고장 날 곳을 미리 찾아 큰돈이 들지 않게 돕는 사람입니다. 3년 동안 무료입니다.",
+  "help": "현장 방문 진단\n메뉴와 원가 정리\n주방 동선 재배치\n기기 교체나 회수\n잘되는 매장 견학과 멘토 연결\n지역 홍보와 정부 지원사업 신청 돕기",
+  "phone": "",
+  "kakao": "https://pf.kakao.com/_BygJX/chat",
+  "mall": "https://pickle.com/m/BqOa9_CmcvBCv5H60dZSCg",
+  "book": "https://pickle.com/m/UV4ZuAfgqHF25Ln78CauZg",
+  "foot": "(주)한소닉과 함께 준비하는 사업의 시안이며, 내용은 아직 확정 전입니다."
+}</script>
+<script id="lib">// 고객에게 보여 주는 값. price 는 인터넷 최저가, m 은 예상 월 렌탈료(부가세 포함)
+const D = {
+  types: ["한식", "일식", "중식", "분식"],
+  sizes: [5, 10, 15, 20],
+  room: {"5": [4.7, 3.5], "10": [7, 4.7], "15": [8.6, 5.8], "20": [10, 6.6]},
+  gear: {
+    "fridge": {"n": "45박스 냉동냉장고", "s": "1260×800, 절반 냉동, 직냉식", "price": 1397720, "zone": "cold", "w": 1.26, "d": 0.8, "m": 56300},
+    "table": {"n": "냉장 테이블", "s": "1500×700, 직냉식", "price": 872000, "zone": "mid", "w": 1.5, "d": 0.7, "m": 35100},
+    "low2": {"n": "낮은 렌지 2구", "s": "1200×600", "price": 344000, "zone": "fire", "w": 1.2, "d": 0.6, "m": 13900},
+    "low3": {"n": "낮은 렌지 3구", "s": "1800×600", "price": 504000, "zone": "fire", "w": 1.8, "d": 0.6, "m": 20300},
+    "wok": {"n": "중화렌지 2구", "s": "1200×800, LPG 기준", "price": 1402500, "zone": "fire", "w": 1.2, "d": 0.8, "m": 56500},
+    "noodle": {"n": "면렌지", "s": "800×900", "price": 2799000, "zone": "fire", "w": 0.8, "d": 0.9, "m": 112700},
+    "griddle": {"n": "그리들", "s": "가스 900×600", "price": 604000, "zone": "fire", "w": 0.9, "d": 0.6, "m": 24300},
+    "boilF": {"n": "해면기 바닥형 4구", "s": "가스 600×600", "price": 680000, "zone": "fire", "w": 0.6, "d": 0.6, "m": 27400},
+    "boilT": {"n": "해면기 탁상형 4구", "s": "전기, 작업대 위", "price": 589790, "zone": "top", "m": 23800},
+    "sala": {"n": "살라만더", "s": "전기, 벽걸이", "price": 229300, "zone": "top", "m": 9200},
+    "tteok": {"n": "떡볶이 조리기", "s": "대형, 작업대 위", "price": 394250, "zone": "top", "m": 15900},
+    "fryer": {"n": "튀김기", "s": "가스 22L", "price": 1089000, "zone": "fire", "w": 0.45, "d": 0.6, "m": 43900},
+    "sink": {"n": "세정대", "s": "1200×700, 스텐", "price": 173900, "zone": "wet", "w": 1.2, "d": 0.7, "m": 7000},
+    "bench": {"n": "작업대", "s": "1500×700, 2단", "price": 150000, "zone": "mid", "w": 1.5, "d": 0.7, "m": 6000},
+    "shelf": {"n": "벽선반", "s": "1500×300, 벽 고정", "price": 110000, "zone": "buy", "m": 0}
+  },
+  common: {
+    "fridge": [1, 1, 2, 3],
+    "table": [1, 1, 2, 3],
+    "fryer": [1, 1, 1, 2],
+    "sink": [1, 2, 2, 3],
+    "bench": [2, 3, 4, 6],
+    "shelf": [2, 4, 6, 8]
+  },
+  byType: {
+    "한식": {"low2": [1, 0, 0, 0], "low3": [0, 1, 2, 2], "griddle": [1, 1, 1, 2]},
+    "일식": {"low2": [1, 1, 2, 2], "boilT": [1, 0, 0, 0], "boilF": [0, 1, 1, 2], "sala": [0, 1, 1, 1]},
+    "중식": {"wok": [1, 1, 2, 2], "boilT": [1, 0, 0, 0], "noodle": [0, 1, 1, 2]},
+    "분식": {"low2": [1, 1, 2, 2], "tteok": [1, 1, 1, 2], "boilT": [1, 1, 1, 2]}
+  },
+  washers: {
+    "under": {"n": "언더", "m": "HQD-810", "s": "작업대 아래, 카페와 작은 식당", "w": 0.6, "d": 0.6, "m2": 110000},
+    "door": {"n": "일반 도어형", "m": "HQD-1210", "s": "일반 식당과 프랜차이즈", "w": 0.65, "d": 0.65, "m2": 120000}
+  },
+  washerQty: [1, 1, 1, 2],
+  groups: [["가게를 계약하기 전에", 0, 6], ["돈을 쓰기 전에", 6, 9], ["주방을 정하기 전에", 9, 12], ["문을 열기 전에", 12, 17]],
+  checks: [
+    ["power", "전기", "계약전력과 증설이 되는지 아시나요?", "건물주에게 계약전력이 몇 kW인지, 늘릴 수 있는지, 비용은 누가 내는지 물어보세요. 고른 기기에 맞는지는 저희가 같이 봅니다."],
+    ["drain", "배수", "세정대와 세척기 자리에 배수구가 있나요?", "배수구가 멀면 바닥 공사가 커집니다. 계약하기 전에 배수구 자리를 사진으로 찍어 상담 때 보여 주세요."],
+    ["vent", "배기", "덕트를 밖으로 뺄 길이 있나요?", "연기를 어디로 뺄지 건물주에게 먼저 허락받으세요. 길이 없으면 메뉴나 자리를 바꾸는 편이 낫습니다."],
+    ["gas", "도시가스", "건물에 도시가스가 들어오나요?", "들어오지 않으면 LPG나 전기 기기로 바꿔야 합니다. LPG는 쓰기 전에 완성검사를 받아야 합니다."],
+    ["use", "건물 용도", "건축물대장에서 음식점을 할 수 있는 용도인지 보셨나요?", "일반음식점은 제2종 근린생활시설이어야 합니다. 정부24에서 건축물대장을 떼어 보고, 다르면 용도를 바꿀 수 있는지 구청에 물어보세요."],
+    ["deed", "등기부", "주인과 빚이 얼마나 있는지 보셨나요?", "등기부에서 계약할 사람이 진짜 주인인지, 저당이 잡혀 있는지 확인하세요."],
+    ["guest", "필요한 손님 수", "하루에 몇 명이 와야 하는지 아시나요?", "월세와 인건비를 넣으면 바로 나옵니다.", ["#guest", "손님 수 계산하기"]],
+    ["works", "공사비", "후드, 배관, 전기 공사 견적을 받으셨나요?", "이 공사는 렌탈료에 들어 있지 않고 폐업해도 돌려받지 못합니다. 계약하기 전에 견적부터 받으세요."],
+    ["cash", "버틸 돈", "손님이 적은 달을 버틸 돈을 따로 두셨나요?", "문을 여는 데 돈을 다 쓰지 마세요. 월세와 인건비, 생활비를 몇 달 낼 수 있는지 먼저 세어 보세요."],
+    ["menu", "메뉴", "팔 메뉴와 가격을 정하셨나요?", "메뉴가 정해져야 필요한 기기가 정해집니다. 적게 시작하면 주방도 작아집니다."],
+    ["staff", "일할 사람", "바쁜 시간에 몇 명이 일할지 정하셨나요?", "주방은 바쁜 시간을 기준으로 짭니다. 적은 인원으로 돌아가는 동선을 같이 찾아 드립니다."],
+    ["kitchen", "주방", "평수에 맞는 주방을 짜 보셨나요?", "업종과 평수를 고르면 배치와 월 렌탈료가 나옵니다.", ["#build", "주방 맞추기"]],
+    ["edu", "위생교육", "식품위생교육 6시간을 받으셨나요?", "문을 열기 전에 받아야 합니다. 조리사, 영양사, 위생사 면허가 있으면 받지 않아도 됩니다."],
+    ["health", "건강진단", "일하는 사람 모두 건강진단을 받았나요?", "음식을 다루는 사람은 일을 시작하기 전에 받아야 합니다. 보건소에 먼저 물어보세요."],
+    ["fire", "소방", "소방 안전시설 대상인지 확인하셨나요?", "바닥이 100㎡(지하는 66㎡) 이상이면 소방서의 완비증명서가 필요할 수 있습니다. 밖에서 바로 들어오는 1층 가게는 빠집니다."],
+    ["report", "영업신고", "구청에 낼 영업신고를 준비하셨나요?", "시설을 갖춘 뒤 구청에 신고하고 영업신고증을 받아야 문을 열 수 있습니다. 필요한 서류는 구청마다 다를 수 있어 먼저 물어보세요."],
+    ["tax", "사업자등록", "사업자등록을 하셨나요?", "문을 연 날부터 20일 안에 해야 합니다. 문을 열기 전에도 할 수 있습니다."]
+  ],
+  extras: ["간냉식으로 바꾸기", "제빙기", "음료 쇼케이스", "반찬 냉장고", "토핑 냉장고", "초밥 쇼케이스", "밥솥과 보온고", "후드 청소", "세제와 린스 공급"],
+  install: {"5": 1000000, "10": 1000000, "15": 1300000, "20": 1650000}
+};
+
+// 배치 예시: 조리 라인은 위쪽 벽(후드 아래), 냉장고는 왼쪽, 세척은 아래쪽 벽, 작업대와 냉장 테이블은 가운데
+(function (root) {
+  const G = .05;
+  function layout(W, H, list) {
+    const out = [], miss = [], hit = r => out.some(o => r.x < o.x + o.w - .001 && o.x < r.x + r.w - .001 && r.y < o.y + o.h - .001 && o.y < r.y + r.h - .001);
+    const ok = r => r.x >= -.001 && r.y >= -.001 && r.x + r.w <= W + .001 && r.y + r.h <= H + .001 && !hit(r);
+    // 출입구(오른쪽 아래)는 비운다
+    out.push({ x: W - .95, y: H - 1, w: .95, h: 1, k: 'door' });
+    const top = (w, d) => { for (let x = 0; x + w <= W + .001; x += G) { const r = { x, y: 0, w, h: d, r: 0 }; if (ok(r)) return r; } };
+    const bottom = (w, d) => { for (let x = 0; x + w <= W + .001; x += G) { const r = { x, y: H - d, w, h: d, r: 0 }; if (ok(r)) return r; } };
+    const left = (w, d) => { for (let y = 0; y + w <= H + .001; y += G) { const r = { x: 0, y, w: d, h: w, r: 1 }; if (ok(r)) return r; } };
+    const right = (w, d) => { for (let y = 0; y + w <= H + .001; y += G) { const r = { x: W - d, y, w: d, h: w, r: 1 }; if (ok(r)) return r; } };
+    // 가운데: 다른 기기와 통로(aisle)를 두고, 작업대끼리는 붙인다
+    const mid = (w, d) => {
+      for (const aisle of [.9, .75, .6]) { let best = null;
+        for (const [a, b, rot] of [[w, d, 0], [d, w, 1]])
+        for (let y = 0; y + b <= H; y += G) for (let x = 0; x + a <= W; x += G) {
+          const r = { x, y, w: a, h: b, r: rot, mid: 1 };
+          if (!ok(r)) continue;
+          let good = 1, joined = 0;
+          for (const o of out) {
+            const dx = Math.max(o.x - r.x - r.w, r.x - o.x - o.w, 0), dy = Math.max(o.y - r.y - r.h, r.y - o.y - o.h, 0), gap = Math.hypot(dx, dy);
+            if (o.mid && gap < .03) joined++; else if (gap < aisle - .02) { good = 0; break; }
+          }
+          if (!good) continue;
+          const c = Math.abs(x + a / 2 - W / 2) + Math.abs(y + b / 2 - H / 2) * 1.6 - joined * 1.5 + rot * .4;
+          if (!best || c < best.c) best = { ...r, c };
+        }
+        if (best) return best; }
+    };
+    const order = { fire: [top, right, left], cold: [left, right, bottom, top], wet: [bottom, right, left], mid: [mid, right, bottom, left, top] };
+    // 냉장고 자리를 먼저 잡되 조리 라인은 냉장고 옆에서 시작한다
+    for (const z of ['cold', 'fire', 'wet', 'mid']) for (const it of list.filter(i => i.zone === z).sort((a, b) => b.w - a.w)) {
+      let r; for (const f of order[z]) { r = f(it.w, it.d); if (r) break; }
+      if (r) out.push({ ...r, k: it.k, n: it.n, zone: z }); else miss.push(it.n);
+    }
+    return { placed: out.filter(o => o.k !== 'door'), miss };
+  }
+  let seq = 0;
+  function draw(W, H, L) {
+    const S = 100, P = 30, u = 'bp' + (++seq), iw = W * S, ih = H * S, q = [];
+    const X = x => P + x * S, Y = y => P + y * S;
+    q.push(`<svg viewBox="0 0 ${iw + P * 2} ${ih + P * 2}" role="img" aria-label="주방 배치 예시">`);
+    q.push(`<defs>
+      <pattern id="${u}m" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.055)" stroke-width="1"/></pattern>
+      <pattern id="${u}M" width="100" height="100" patternUnits="userSpaceOnUse"><rect width="100" height="100" fill="url(#${u}m)"/><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)" stroke-width="1.2"/></pattern>
+      <linearGradient id="${u}s" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#F8FAFD"/><stop offset=".55" stop-color="#E3E9F1"/><stop offset="1" stop-color="#C3CEDC"/></linearGradient>
+      <linearGradient id="${u}v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9EAF5"/><stop offset="1" stop-color="#A9CBE0"/></linearGradient>
+      <filter id="${u}d" x="-15%" y="-15%" width="130%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#050B18" flood-opacity=".45"/></filter>
+    </defs>`);
+    // 도면 시트(딥 네이비)와 격자
+    q.push(`<rect x="${P - 16}" y="${P - 16}" width="${iw + 32}" height="${ih + 32}" rx="12" fill="var(--bp)" stroke="rgba(255,255,255,.16)" stroke-width="1.5"/>`);
+    q.push(`<rect x="${P}" y="${P}" width="${iw}" height="${ih}" fill="url(#${u}M)"/>`);
+    // 벽(흰색) — 오른쪽 아래 출입구는 비운다
+    const dx = X(W - .95);
+    const wall = `M${dx} ${P + ih} H${P} V${P} H${P + iw} V${P + ih}`;
+    q.push(`<path d="${wall}" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="18"/>`);
+    q.push(`<path d="${wall}" fill="none" stroke="#F6F9FD" stroke-width="8"/>`);
+    // 출입문과 문 열림 호
+    q.push(`<line x1="${dx}" y1="${P + ih}" x2="${dx}" y2="${P + ih - 80}" stroke="#F6F9FD" stroke-width="4" stroke-linecap="round"/>`);
+    q.push(`<path d="M${dx + 80} ${P + ih} A80 80 0 0 0 ${dx} ${P + ih - 80}" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2" stroke-dasharray="6 6"/>`);
+    q.push(`<circle cx="${dx}" cy="${P + ih}" r="4.5" fill="#FFC46B"/>`);
+    // 후드 구역(따뜻한 앰버 점선)
+    const fire = L.placed.filter(o => o.zone === 'fire' && !o.r && o.y === 0);
+    let hood = false;
+    if (fire.length) {
+      hood = true;
+      const a = Math.min(...fire.map(o => o.x)), b = Math.max(...fire.map(o => o.x + o.w)), d = Math.max(...fire.map(o => o.h));
+      q.push(`<rect x="${X(a) - 8}" y="${P - 8}" width="${(b - a) * S + 16}" height="${d * S + 46}" rx="8" fill="rgba(242,160,61,.10)" stroke="#F2A03D" stroke-width="2" stroke-dasharray="9 7"/>`);
+      q.push(`<text x="${X(b) - 2}" y="${P + d * S + 30}" text-anchor="end" font-size="14" font-weight="700" fill="#FFC46B">조리 · 후드</text>`);
+    }
+    // 스텐 기기
+    for (const o of L.placed) {
+      const w = (o.r ? o.h : o.w) * S, h = (o.r ? o.w : o.h) * S, x = X(o.x), y = Y(o.y), g = [];
+      const c = (n, f) => { for (let i = 0; i < n; i++) f((i + .5) * w / n, i); };
+      g.push(`<rect x="2" y="2" width="${w - 4}" height="${h - 4}" rx="5" fill="url(#${u}s)" stroke="#0B1730" stroke-width="1.6" filter="url(#${u}d)"/>`);
+      g.push(`<rect x="4.5" y="4.5" width="${w - 9}" height="${h - 9}" rx="3.5" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1"/>`);
+      const burner = n => c(n, cx => {
+        const r = Math.min(w / n, h) * .30, cy = h * .46;
+        g.push(`<circle cx="${cx}" cy="${cy}" r="${r}" fill="#243049" stroke="#5D6B82" stroke-width="4"/>`);
+        g.push(`<circle cx="${cx}" cy="${cy}" r="${r * .52}" fill="none" stroke="#93A1B5" stroke-width="1.5"/>`);
+        g.push(`<circle cx="${cx}" cy="${cy}" r="${r * .16}" fill="#FF8A3D"/>`);
+      });
+      if (/low|wok/.test(o.k)) burner(o.k === 'low3' ? 3 : 2);
+      else if (o.k === 'griddle') {
+        g.push(`<rect x="10" y="10" width="${w - 20}" height="${h - 22}" rx="4" fill="#2C3648" stroke="#5D6B82" stroke-width="1.5"/>`);
+        g.push(`<path d="M${w * .33} 16V${h - 18}M${w * .67} 16V${h - 18}" stroke="rgba(255,255,255,.18)" stroke-width="1.5"/>`);
+      }
+      else if (o.k === 'fryer') {
+        g.push(`<rect x="8" y="9" width="${w - 16}" height="${h - 20}" rx="5" fill="#D9A441" stroke="#8A5A12" stroke-width="1.5"/>`);
+        g.push(`<path d="M${w * .5} 14V${h - 16}M${w * .36} 14V${h - 16}M${w * .64} 14V${h - 16}" stroke="rgba(255,255,255,.35)" stroke-width="1.2"/>`);
+      }
+      else if (/noodle|boilF/.test(o.k)) c(2, cx => [.3, .68].forEach(t => {
+        const rr = Math.min(w / 2, h / 2) * .32;
+        g.push(`<circle cx="${cx}" cy="${h * t}" r="${rr}" fill="#16233F" stroke="#5D6B82" stroke-width="2.5"/>`);
+        g.push(`<circle cx="${cx}" cy="${h * t}" r="${rr * .5}" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="1.2"/>`);
+      }));
+      else if (o.k === 'sink') {
+        g.push(`<rect x="9" y="13" width="${w - 18}" height="${h - 26}" rx="8" fill="#AFC6DA" stroke="#3D506B" stroke-width="1.5"/>`);
+        g.push(`<rect x="15" y="18" width="${w - 30}" height="${h - 36}" rx="5" fill="#8FA9C1" stroke="rgba(255,255,255,.4)" stroke-width="1"/>`);
+        g.push(`<circle cx="${w / 2}" cy="${h * .68}" r="4.5" fill="#2B3A55"/>`);
+        g.push(`<path d="M${w - 18} 7v10" stroke="#2B3A55" stroke-width="3" stroke-linecap="round"/>`);
+      }
+      else if (o.k === 'fridge') {
+        g.push(`<path d="M${w / 2} 5V${h - 5}" stroke="#5D6B82" stroke-width="2"/>`);
+        g.push(`<path d="M5 ${h - 16}H${w - 5}" stroke="#5D6B82" stroke-width="1.3" opacity=".7"/>`);
+        g.push(`<path d="M${w / 2 - 9} ${h - 26}h-14M${w / 2 + 9} ${h - 26}h14" stroke="#2B3A55" stroke-width="4" stroke-linecap="round"/>`);
+      }
+      else if (o.k === 'table') {
+        g.push(`<path d="M5 ${h - 12}H${w - 5}M${w / 3} ${h - 12}V${h - 5}M${w * 2 / 3} ${h - 12}V${h - 5}" stroke="#5D6B82" stroke-width="1.3"/>`);
+      }
+      else if (o.k === 'washer') {
+        g.push(`<rect x="6" y="6" width="${w - 12}" height="${h - 12}" rx="4" fill="url(#${u}v)" stroke="#3D506B" stroke-width="1.5"/>`);
+        g.push(`<path d="M${w / 2 - 12} ${h * .42}h24M${w / 2} ${h * .42 - 12}v24" stroke="#2C6D80" stroke-width="4" stroke-linecap="round"/>`);
+        g.push(`<text x="${w / 2}" y="${h - 9}" text-anchor="middle" font-size="13" font-weight="700" fill="#14213D">세척기</text>`);
+      }
+      const label = { fridge: '냉장고', table: '냉장 테이블', bench: '작업대', sink: '세정대' }[o.k];
+      if (label) {
+        const fs = o.k === 'sink' ? 14.5 : 15.5;
+        const ly = o.k === 'sink' ? h * .36 : o.k === 'table' ? h * .40 : h / 2 + 5;
+        const rot = o.r ? ` transform="rotate(-90 ${w / 2} ${h / 2})"` : '';
+        g.push(`<text x="${w / 2}" y="${ly}"${rot} text-anchor="middle" font-size="${fs}" font-weight="700" fill="#14213D" stroke="rgba(240,244,250,.92)" stroke-width="5" paint-order="stroke" stroke-linejoin="round">${label}</text>`);
+      }
+      const t = o.r ? `translate(${x + h} ${y}) rotate(90)` : `translate(${x} ${y})`;
+      q.push(`<g transform="${t}"><title>${o.n}</title>${g.join('')}</g>`);
+    }
+    q.push('</svg>');
+    // 도면 아래 구역 칩
+    const orderZ = [['cold', '냉장'], ['fire', hood ? '조리(후드)' : '조리'], ['wet', '세척'], ['mid', '작업대'], ['top', '작업대 위·벽']];
+    const zs = orderZ.filter(([z]) => L.placed.some(o => o.zone === z));
+    if (zs.length) q.push(`<div class="zones">${zs.map(([z, n]) => `<span class="zc z-${z}"><i></i>${n}</span>`).join('')}</div>`);
+    return q.join('');
+  }
+  root.Plan = { layout, draw };
+})(typeof window === 'undefined' ? globalThis : window);
+</script>
+<script id="app">{
+const $ = id => document.getElementById(id), all = q => [...document.querySelectorAll(q)];
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const man = n => { const v = Math.round(n / 1e4), a = Math.abs(v), s = v < 0 ? '−' : ''; return a >= 1e4 ? s + Math.floor(a / 1e4) + '억' + (a % 1e4 ? ' ' + (a % 1e4).toLocaleString('ko-KR') + '만 원' : ' 원') : s + a.toLocaleString('ko-KR') + '만 원'; };
+const won = n => Math.round(n).toLocaleString('ko-KR') + '원';
+let toastT = 0;
+const toast = m => { const t = $('toast'); if (!t) return; t.textContent = m; t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on'), 2800); };
+
+// ── 화면 글과 링크는 <script id="copy">의 JSON에서 고친다 ──
+const copy = JSON.parse($('copy').textContent);
+const url = u => /^https:\/\//.test(u) ? u : '';
+const lines = t => t.split('\n').map(x => x.trim()).filter(Boolean);
+function paint() {
+  all('[data-t]').forEach(e => e.textContent = copy[e.dataset.t]);
+  all('a[data-l]').forEach(e => { const u = url(copy[e.dataset.l]); u ? e.href = u : e.removeAttribute('href'); });
+  $('tel').textContent = copy.phone ? ', 전화 ' + copy.phone : '';
+  for (const k of ['feeBox', 'cmpBox', 'footFee']) $(k).hidden = !copy.showFee;
+}
+
+// ── 계산 ──
+const std = (type, size) => { const i = D.sizes.indexOf(size), q = {}; for (const [k, v] of Object.entries({ ...D.common, ...D.byType[type] })) if (v[i]) q[k] = v[i]; return q; };
+const fresh = (type, size, keep = {}) => ({ extras: [], checks: {}, ...keep, type, size, qty: std(type, size), washer: size === 5 ? 'under' : 'door', wq: D.washerQty[D.sizes.indexOf(size)] });
+let st = fresh('한식', 10), view = 'start', shops = 10;
+const kept = () => ({ extras: st.extras, checks: st.checks, biz: st.biz });
+function quote(s) {
+  const keys = Object.keys(s.qty).filter(k => s.qty[k]), sum = f => keys.reduce((a, k) => a + f(D.gear[k], k) * s.qty[k], 0);
+  const buy = sum((g, k) => k === 'shelf' ? 0 : g.price), gearFee = sum(g => g.m), fee = gearFee + D.washers[s.washer].m2 * s.wq;
+  const shelf = (s.qty.shelf || 0) * D.gear.shelf.price, install = D.install[s.size], deposit = fee * 3;
+  return { buy, gearFee, fee, shelf, install, deposit, first: deposit + install + shelf };
+}
+const planList = s => [...Object.keys(s.qty).filter(k => D.gear[k].w).flatMap(k => Array.from({ length: s.qty[k] }, () => ({ ...D.gear[k], k }))), ...Array.from({ length: s.wq }, () => ({ ...D.washers[s.washer], n: '식기세척기', k: 'washer', zone: 'wet' }))];
+const drawPlan = (id, s) => { const [W, H] = D.room[s.size], L = Plan.layout(W, H, planList(s)); $(id).innerHTML = Plan.draw(W, H, L); return L; };
+const BZ = [['rent', '월세 (만 원)', 250], ['pay', '인건비 (만 원)', 600], ['etc', '다른 고정비 (만 원)', 150], ['food', '재료비와 수수료 (매출의 %)', 40], ['price', '손님 한 명 평균 금액 (원)', 12000], ['days', '한 달 영업일', 26]];
+const bizDef = Object.fromEntries(BZ.map(([k, , v]) => [k, v]));
+function guests() { const b = { ...bizDef, ...st.biz }, fixed = (b.rent + b.pay + b.etc) * 1e4 + quote(st).fee, left = b.price * (1 - b.food / 100); return left > 0 && b.days > 0 ? { n: Math.ceil(fixed / left / b.days - 1e-9), fixed, sales: fixed / (1 - b.food / 100) } : null; }
+const keep = () => { try { localStorage.setItem('onkitchen-open', JSON.stringify(st)); } catch {} };
+const acts = () => `<button type="button" class="btn ghost" data-copy>글 복사하기</button> ${url(copy.kakao) ? `<a class="btn" href="${esc(url(copy.kakao))}" target="_blank" rel="noopener">카카오톡 상담 열기</a>` : ''}<p class="small" data-done role="status"></p>`;
+
+// ── 창업 전 점검 ──
+function bizOut() {
+  const g = guests(); $('need').textContent = g ? `하루 ${g.n.toLocaleString('ko-KR')}명` : '계산할 수 없습니다';
+  $('needN').textContent = g ? `한 달 매출 약 ${man(g.sales)}, 고정비 약 ${man(g.fixed)}입니다. 고정비에 예상 주방 렌탈료가 들어 있습니다.` : '재료비 비율과 손님 한 명 금액을 확인해 주세요.';
+}
+function start0() {
+  drawPlan('plan0', st);
+  const c = st.checks, ok = D.checks.filter(x => c[x[0]] === 'y').length, todo = D.checks.filter(x => c[x[0]] && c[x[0]] !== 'y');
+  const item = ([k, a, q, h, go]) => `<div class="chk"><span class="cq"><b>${a}</b><span>${q}</span></span><div class="seg ans" role="group" aria-label="${a}">${[['y', '예'], ['n', '아니요'], ['u', '모름']].map(([v, t]) => `<button type="button" data-c="${k}" data-v="${v}" aria-label="${a} ${t}" aria-pressed="${c[k] === v}">${t}</button>`).join('')}</div>${c[k] && c[k] !== 'y' ? `<p class="tip">${h}${go ? ` <a href="${go[0]}">${go[1]}</a>` : ''}</p>` : ''}</div>`;
+  const grp = ([t, a, b], cls = '') => `<div class="grp ${cls}"><h3>${t}</h3>${D.checks.slice(a, b).map(item).join('')}</div>`;
+  $('ckSum').textContent = `${D.checks.length}가지 가운데 ${ok}가지 준비됐습니다. ${todo.length ? `${todo.length}가지는 도움이 필요합니다.` : '모르는 것은 모름을 누르면 할 일을 알려 드립니다.'}`;
+  $('ckCount').textContent = `${ok} / ${D.checks.length}`;
+  $('ckBar').style.width = ok / D.checks.length * 100 + '%';
+  $('ck0').innerHTML = grp(D.groups[0]); $('ckRest').innerHTML = D.groups.slice(1).map(g => grp(g, 'card')).join('');
+  $('ckHelp').innerHTML = todo.length ? `<p>계약하기 전에 풀어야 할 것부터 차례로 적었습니다.</p><ol class="plain">${todo.map(x => `<li><b>${x[1]}</b> ${x[3]}</li>`).join('')}</ol><a class="btn" href="#apply">이 목록으로 상담하기</a>` : ok === D.checks.length ? '<p>모두 준비되셨습니다. 이제 주방을 정하고 현장을 함께 보겠습니다.</p><a class="btn" href="#apply">상담하기</a>' : '<p>위에서 아니요나 모름을 고르면, 해야 할 일이 여기에 모입니다.</p>';
+  $('biz').innerHTML = BZ.map(([k, t]) => `<label class="fl">${t}<input id="b-${k}" data-b="${k}" type="number" min="0" inputmode="numeric" value="${(st.biz || bizDef)[k]}"></label>`).join('');
+  bizOut();
+}
+// ── 주방 맞추기 ──
+const seg = (id, list, cur, name) => { $(id).innerHTML = list.map(([v, t]) => `<button type="button" data-${name}="${v}" aria-pressed="${v == cur}">${t}</button>`).join(''); };
+function message() {
+  const q = quote(st), g = guests(), v = i => $('f-' + i).value.trim(), pick = f => D.checks.filter(f).map(x => x[1]).join(', '), todo = pick(x => st.checks[x[0]] && st.checks[x[0]] !== 'y');
+  $('msg').value = ['[온키친 성공 창업 상담]', `주방: ${st.type} ${st.size}평, 3년 렌탈`, copy.showFee ? `예상 월 렌탈료: 약 ${man(q.fee)}` : '', '기기: ' + Object.keys(st.qty).filter(k => st.qty[k]).map(k => `${D.gear[k].n} ${st.qty[k]}`).join(', ') + `, 식기세척기 ${D.washers[st.washer].n} ${st.wq}`, st.extras.length ? '더 필요한 것: ' + st.extras.join(', ') : '', st.biz && g ? `하루에 필요한 손님: ${g.n}명` : '', todo ? '도움이 필요한 것: ' + todo : '', v('area') ? '가게 위치: ' + v('area') : '', v('open') ? '개업 예정: ' + v('open') : '', v('memo') ? '남길 말: ' + v('memo') : ''].filter(Boolean).join('\n');
+}
+function build() {
+  seg('s-type', D.types.map(t => [t, t]), st.type, 'type'); seg('s-size', D.sizes.map(t => [t, t + '평']), st.size, 'size');
+  const q = quote(st), L = drawPlan('plan', st), [W, H] = D.room[st.size], over = Object.keys(st.qty).filter(k => st.qty[k] && D.gear[k].zone === 'top').map(k => D.gear[k].n);
+  $('planT').textContent = `${st.type} ${st.size}평 주방`;
+  $('planN').innerHTML = `${W} × ${H}m 배치 예시입니다. 점선은 후드 범위입니다.` + (over.length ? ` ${over.join(', ')}는 작업대 위나 벽에 놓습니다.` : '') + (L.miss.length ? ` <b>${L.miss.join(', ')}는 이 크기에 다 들어가지 않습니다. 수량을 줄이거나 현장 확인이 필요합니다.</b>` : '');
+  $('fee').textContent = '약 ' + man(q.fee); $('feeN').textContent = `하루 약 ${Math.round(q.fee / 10700 / 26 * 60)}분 일값입니다. 2027년 최저임금 10,700원, 한 달 26일 영업 기준입니다.`;
+  $('sum').innerHTML = [['보증금 (3개월분, 돌려받는 돈)', q.deposit], ['설치비', q.install], ['벽선반 구매', q.shelf], ['처음 내는 돈', q.first]].map(([a, b], i) => i === 3 ? `<dt class="total"><b>${a}</b></dt><dd class="total"><b>약 ${man(b)}</b></dd>` : `<dt>${a}</dt><dd>약 ${man(b)}</dd>`).join('');
+  $('items').innerHTML = Object.keys(D.gear).filter(k => k in st.qty).map(k => { const g = D.gear[k], n = st.qty[k]; return `<div class="item"><span class="iname"><b>${g.n}</b><small>${g.s}</small></span><span class="step"><button type="button" data-q="${k}" data-d="-1" aria-label="${g.n} 줄이기">−</button><span aria-live="polite">${n}</span><button type="button" data-q="${k}" data-d="1" aria-label="${g.n} 늘리기">+</button></span><output>${!copy.showFee ? '' : k === 'shelf' ? '구매 ' + won(g.price * n) : '월 약 ' + won(g.m * n)}</output></div>`; }).join('');
+  $('washers').innerHTML = Object.entries(D.washers).map(([k, w]) => `<button type="button" class="pick" data-w="${k}" aria-pressed="${k === st.washer}"><span class="rl"><span class="rad" aria-hidden="true"></span><span class="rt"><span class="pn"><b>${w.n}</b><em>${w.m}</em></span><small>${w.s}</small></span></span>${copy.showFee ? `<span class="pp">월 약 ${won(w.m2)}</span>` : ''}</button>`).join('');
+  $('extras').innerHTML = D.extras.map((x, i) => `<button type="button" data-x="${i}" aria-pressed="${st.extras.includes(x)}">${x}</button>`).join('');
+  const rent = q.gearFee * 36, mx = Math.max(q.buy, rent, 1);
+  $('cmp').innerHTML = [['인터넷 최저가로 구매', q.buy, ''], ['3년 렌탈', rent, 'hot']].map(([a, b, c]) => `<div class="bar ${c}"><div class="bt"><span>${a}</span><b>약 ${man(b)}</b></div><div class="tr"><i style="width:${Math.max(2, b / mx * 100)}%"></i></div></div>`).join('');
+  $('cmpN').textContent = `식기세척기와 벽선반을 뺀 기기 값입니다. 3년 렌탈은 구매보다 약 ${man(rent - q.buy)} 더 냅니다. 그 안에 무료 비포서비스, 고장 수리, 자금 부담이 들어 있습니다. 현금이나 낮은 금리의 대출이 있다면 구매가 총액으로는 유리합니다.`;
+  all('#apply .acts').forEach(e => e.innerHTML = acts()); message();
+}
+// ── 가맹본부 되기 ──
+const DOC = ['아직 시작 전', '준비 중', '등록 완료'], hq = { stores: 1, months: 6, now: '', need: '', goal: 3, doc: DOC[0], brand: '', memo: '' };
+function readyOut() {
+  const n = k => +hq[k] || 0, a = n('stores') > 0 && n('months') >= 12, b = n('now') > 0 && n('need') > 0 && n('now') >= n('need'), c = hq.doc === DOC[2];
+  const L = [['직영점 1년 운영', a, !n('stores') ? '직영점 한 곳을 먼저 엽니다.' : a ? `직영점 ${n('stores')}곳, ${n('months')}개월 운영` : `앞으로 ${12 - n('months')}개월 더 운영하며 기록을 쌓습니다.`], ['손님 수로 확인', b, !n('now') || !n('need') ? '하루 손님과 필요한 손님을 넣어 주세요.' : b ? `필요한 ${n('need')}명을 채우고 있습니다.` : `하루 ${n('need') - n('now')}명이 모자랍니다. 가맹보다 직영점을 먼저 돕겠습니다.`], ['정보공개서 등록', c, c ? '등록을 마쳤습니다.' : a ? '등록을 준비할 수 있습니다.' : '1년 운영을 채운 뒤 등록합니다.']];
+  $('hqOut').innerHTML = `<h3>${a && b && c ? '첫 가맹점을 이야기할 때입니다' : '가맹점을 받기 전에 할 일'}</h3><ol class="steps">${L.map(([x, ok, y]) => `<li class="${ok ? 'ok' : ''}"><a><b>${x}</b><span>${y}</span></a></li>`).join('')}</ol>`;
+  $('msg2').value = ['[온키친 가맹본부 상담]', hq.brand ? '브랜드: ' + hq.brand : '', `직영점: ${n('stores')}곳, ${n('months')}개월`, n('now') ? `하루 손님: ${n('now')}명${n('need') ? `, 필요한 손님 ${n('need')}명` : ''}` : '', `정보공개서: ${hq.doc}`, `첫해 가맹점 목표: ${n('goal')}곳`, `표준 주방: ${st.type} ${st.size}평`, hq.memo ? '남길 말: ' + hq.memo : ''].filter(Boolean).join('\n');
+}
+function brandOut() {
+  const q = quote(st), g = guests(), L = Object.keys(st.qty).filter(k => st.qty[k]).map(k => `${D.gear[k].n} ${st.qty[k] * shops}대`); L.push(`식기세척기 ${D.washers[st.washer].n} ${st.wq * shops}대`);
+  $('brOut').innerHTML = `<div class="kpi">${copy.showFee ? `<div><b>약 ${man(q.fee)}</b>가맹점 한 곳 예상 월 렌탈료</div><div><b>약 ${man(q.first)}</b>가맹점 한 곳이 처음 내는 돈</div>` : ''}<div><b>${g ? '하루 ' + g.n + '명' : '확인 필요'}</b>가맹점이 손해 보지 않는 손님 수</div></div><h3>${shops}곳에 들어갈 기기</h3><p class="glist">${L.join(', ')}</p>`;
+}
+function brand() {
+  $('v-brand').innerHTML = `<div class="band"><div class="wrap"><div class="duo">
+    <div class="board"><div class="board-head"><h1>잘되는 직영점을<br>가맹본부로 키웁니다</h1></div><p class="board-lead">직영점이 잘되는 이유를 숫자와 주방으로 정리하고, 그 뒤에 가맹점을 함께 늘립니다.</p><div id="planB"></div><p class="board-note">지금 고른 표준 주방: ${st.type} ${st.size}평</p></div>
+    <div class="card pad"><h2>직영점에서 가맹본부까지</h2><ol class="steps">${[['직영점 살펴보기', '손님 수, 인원, 주방 동선을 함께 봅니다.'], ['표준 주방 설계', '적은 인원으로 돌아가는 주방 하나를 정합니다.'], ['1년 운영 기록', '가맹점에 보여 줄 수 있는 실제 숫자를 쌓습니다.'], ['정보공개서 등록', '등록은 전문가와 하고, 주방과 기기 자료는 저희가 준비합니다.'], ['첫 가맹점', '같은 규격의 주방을 놓고 자리 잡는지 확인합니다.'], ['함께 성장', '가맹점이 어려우면 본사와 같이 찾아가 돕습니다.']].map(([a, b]) => `<li><a><b>${a}</b><span>${b}</span></a></li>`).join('')}</ol></div>
+  </div></div></div>
+  <div class="band sand"><div class="wrap"><div class="card pad"><form id="hqForm">
+    <div class="wide"><h2>우리 가게도 가맹본부가 될 수 있나요?</h2><p>숫자를 넣으면 남은 일이 바로 보입니다.</p></div>
+    ${[['stores', '직영점 수 (곳)'], ['months', '가장 오래된 직영점 운영 기간 (개월)'], ['now', '하루 평균 손님 (명)'], ['need', '필요한 손님 (명)'], ['goal', '첫해에 열고 싶은 가맹점 (곳)']].map(([k, t]) => `<label class="fl">${t}<input type="number" min="0" id="hq-${k}" data-h="${k}" value="${esc(hq[k])}"></label>`).join('')}
+    <label class="fl">정보공개서<select id="hq-doc" data-h="doc">${DOC.map(x => `<option ${x === hq.doc ? 'selected' : ''}>${x}</option>`).join('')}</select></label>
+    <p class="wide small">필요한 손님 수를 모르면 <a href="#guest">창업 전 점검 화면</a>에서 계산할 수 있습니다.</p>
+    <div class="wide" id="hqOut"></div>
+  </form></div><p class="small note">가맹사업법은 직영점 한 곳 이상을 1년 이상 운영한 뒤 정보공개서를 등록하고, 계약 14일 전까지 가맹 희망자에게 주도록 합니다. 예외가 있으니 등록 전에 가맹거래사나 변호사와 확인하세요. 2026년 12월 30일에 확인한 내용입니다.</p></div></div>
+  <div class="band"><div class="wrap"><div class="card pad"><div class="row"><h2>우리 브랜드 표준 주방</h2><a class="btn ghost" href="#build">표준 주방 바꾸기</a></div><div class="grid" style="margin-bottom:24px"><label class="fl">계획한 매장 수<input id="br-n" type="number" min="1" max="1000" value="${shops}"></label></div><div id="brOut"></div></div></div></div>
+  <div class="band ink"><div class="wrap"><h2>카카오톡으로 가맹본부 상담하기</h2><form class="fgrid"><label class="fl">브랜드 이름<input id="hq-brand" data-h="brand" value="${esc(hq.brand)}"></label><label class="fl">남길 말<input id="hq-memo" data-h="memo" value="${esc(hq.memo)}"></label><label class="fl wide">보낼 글<textarea id="msg2" rows="7" readonly></textarea></label></form><div class="acts">${acts()}</div></div></div>`;
+  drawPlan('planB', st); brandOut(); readyOut();
+}
+// ── 문을 연 뒤 ──
+function care() {
+  const li = L => `<ul class="plain">${L.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
+  $('v-care').innerHTML = `<div class="band"><div class="wrap"><div class="duo">
+    <div class="board"><div class="board-head"><h1>매달 코디가<br>찾아옵니다</h1></div><p class="board-lead">${esc(copy.cody)}</p><div id="planM"></div><p class="board-note">지금 고른 주방: ${st.type} ${st.size}평</p></div>
+    <div class="card pad"><h2>문을 연 뒤에도 함께합니다</h2><ol class="steps">${[['설치', '시운전까지 확인합니다'], ['3년 동안 매달', '코디 방문과 고장 수리가 렌탈료에 들어 있습니다'], ['3년이 되는 날', '기기가 내 것이 됩니다'], ['그 뒤', '원하시면 유상 케어 서비스로 계속 돌봅니다'], ['다음 가게', '첫 성공을 2호점과 사업 확장으로 잇습니다']].map(([a, b]) => `<li><a><b>${a}</b><span>${b}</span></a></li>`).join('')}</ol></div>
+  </div></div></div>
+  <div class="band ink"><div class="wrap cols"><div><h2>장사가 힘들 때는 먼저 말씀해 주세요</h2><p>손님이 줄거나 일손이 모자랄 때 혼자 버티지 마세요. 가게에 찾아가 주방과 메뉴부터 같이 보겠습니다.</p></div><div><h3>이런 도움을 준비하고 있습니다</h3>${li(lines(copy.help))}<p class="small">가게 사정에 맞춰 함께 정합니다. 지원 내용은 아직 확정 전입니다.</p></div></div></div>
+  <div class="band"><div class="wrap cols"><div class="card pad"><h2>필요한 물품은 구매로</h2><p>물품은 렌탈이 아니라 구매입니다. 값을 먼저 알려 드리고, 사겠다고 하신 뒤에 보냅니다. 사지 않으셔도 코디 방문은 그대로입니다.</p>${url(copy.mall) ? `<a class="btn ghost" href="${esc(url(copy.mall))}" target="_blank" rel="noopener">온키친몰 둘러보기</a>` : ''}</div><div class="card pad"><h2>관리 앱 한결로 이어집니다</h2><p>한결은 지금 시연용 앱이고, 실제 기기와 연결한 기록은 아직 없습니다. 이런 순서로 준비합니다.</p>${li(['먼저: 기기 등록, 점검 일정, 위생 점검표, 카카오 알림', '다음: 식기세척기 상태와 사용 횟수', '그다음: 후드와 자동소화장치 상태, 도면 위 관리'])}</div></div></div>`;
+  drawPlan('planM', st);
+}
+
+// ── 화면 이동 ──
+const V = { start: ['창업 전 점검', start0], build: ['주방 맞추기', build], brand: ['가맹본부 되기', brand], care: ['문을 연 뒤', care] };
+function show(scroll) {
+  const h = location.hash.slice(1), v = h === 'apply' ? 'build' : h; view = V[v] ? v : 'start';
+  for (const k in V) $('v-' + k).hidden = k !== view;
+  $('nav').innerHTML = Object.keys(V).map(k => `<a href="#${k}" ${k === view ? 'aria-current="page"' : ''}>${V[k][0]}</a>`).join('');
+  V[view][1](); if (['apply', 'site', 'guest', 'more'].includes(h)) $(h).scrollIntoView(); else if (scroll) scrollTo(0, 0);
+}
+addEventListener('hashchange', () => show(true));
+document.addEventListener('submit', e => e.preventDefault());
+document.querySelector('main').addEventListener('input', e => {
+  const t = e.target, d = t.dataset, n = parseFloat(t.value);
+  if (d.b && n >= 0) { st.biz = { ...bizDef, ...st.biz, [d.b]: n }; bizOut(); keep(); }
+  else if (d.h) { hq[d.h] = t.value; readyOut(); }
+  else if (t.id === 'br-n' && n > 0) { shops = Math.min(1000, Math.round(n)); brandOut(); }
+  else if (/^f-/.test(t.id)) message();
+});
+document.querySelector('main').addEventListener('click', async e => {
+  const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
+  if ('copy' in d) { const box = b.closest('.band'), t = box.querySelector('textarea'), done = box.querySelector('[data-done]'); try { await navigator.clipboard.writeText(t.value); done.textContent = '복사했습니다. 카카오톡 상담창에 붙여 넣어 주세요.'; toast('복사했습니다. 카카오톡 상담창에 붙여 넣어 주세요.'); } catch { t.focus(); t.select(); done.textContent = '글을 골라 두었습니다. 길게 누르거나 Ctrl+C로 복사해 주세요.'; toast('글을 골라 두었습니다. 길게 누르거나 Ctrl+C로 복사해 주세요.'); } return; }
+  const key = [...b.attributes].filter(a => a.name.startsWith('data-')).map(a => `[${a.name}="${a.value}"]`).join('');
+  if (d.c) { st.checks = { ...st.checks, [d.c]: d.v }; keep(); start0(); }
+  else { if (d.type) st = fresh(d.type, st.size, kept()); else if (d.size) st = fresh(st.type, +d.size, kept()); else if (d.q) st.qty[d.q] = Math.min(12, Math.max(0, st.qty[d.q] + +d.d)); else if (d.w) st.washer = d.w; else if (d.x) { const x = D.extras[d.x]; st.extras = st.extras.includes(x) ? st.extras.filter(y => y !== x) : [...st.extras, x]; } else if (b.id === 'reset') st = fresh(st.type, st.size, kept()); else return; keep(); build(); }
+  if (key) document.querySelector('main ' + key)?.focus({ preventScroll: true });
+});
+
+function begin(d) {
+  try { const o = d?.st || JSON.parse(localStorage.getItem('onkitchen-open')); if (o && D.types.includes(o.type) && D.sizes.includes(o.size) && D.washers[o.washer] && Object.keys(o.qty).every(k => D.gear[k])) st = o; } catch {}
+  Object.assign(hq, d?.hq); for (const k in d?.f || {}) if ($(k)) $(k).value = d.f[k];
+  paint(); show();
+}
+begin({});
+}
+</script>
+</body>
+</html>
